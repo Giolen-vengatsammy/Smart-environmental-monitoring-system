@@ -24,6 +24,17 @@ Watch the complete project demonstration:
 
 [Watch on YouTube](https://youtu.be/ajfLB5iviT0) 
 
+## Project Images
+
+### Hardware Setup and Normal Environmental Condition
+
+![Hardware Setup](IMG_5402.JPG)
+
+
+### Warning Environmental Condition
+
+![Warning Condition](IMG_5404.JPG)
+
 ## Project Objectives
 
 - Monitor environmental temperature in real time.
